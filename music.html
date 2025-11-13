@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Favorite Music 💙</title>
+  <style>
+    bODY{
+      background: linear-gradient(to righT ,#ffeb3b, #d2b48c, #b8860b, #8b5e3c);
+    }
+    h1 {
+      text-align: center;
+      color: #744700;
+    }
+    h2 {
+      text-align: center;
+      border: 1px solid #0000;
+      background-color: #744700;
+      padding: 15px;
+      font-size: 20px;
+      border-radius: 5px;
+      color: blanchedalmond;
+    }
+    h3 {
+      color: #744700;
+      text-align: center;
+      font-size: 20px;
+    }
+    img {
+      display: block;
+      margin: 0 auto;
+      max-width: 300%;
+      border-radius: 6px;
+    }
+    p {
+      line-height: 20px;
+      text-align: justify;
+      font-size: 20px;
+      margin: 20px 0 10px;
+    }
+    button {
+      display: block;
+      margin: 20px auto;
+      background: #744700;
+      color: white;
+      font-size: 18px;
+      padding: 15px 20px;
+      border: none;
+      border-radius: 6px;
+      box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+      transition: all 200ms ease-in-out;
+    }
+    button:hover {
+      opacity: 0.9;
+      cursor: pointer;
+    }
+    .learn-more {
+      display: block;
+      margin-top: 10px;
+      color: #744700;
+      text-decoration: none;
+      font-size: 20px;
+    }
+    .learn-more:hover {
+      text-decoration: underline;
+    }
+    .ul {
+      text-align: center;
+      list-style-type: none;
+      padding: 0;
+    }
+    .footer {
+      text-align: center;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 30px 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>My favorite music</h1>
+    <h2 id="heading">I love Persian musics</h2>
+    <img src="https://www.shutterstock.com/image-photo/music-instrumentskeyboard-synthesizer-violin-acoustic-260nw-471524468.jpg" alt="Music Instrument" />
+    <p>
+      The music of Iran encompasses music produced by Iranian artists. In addition to the traditional folk and classical genres,
+      it also includes pop and internationally celebrated styles such as jazz, rock, and hip hop. Iranian music influenced other 
+      cultures in West Asia, building up much of the musical terminology of the neighboring Turkic and Arabic cultures, and reached 
+      India through the 16th-century Persianate Mughal Empire, whose court promoted new musical forms by bringing Iranian musicians.
+      <br />
+      <strong>History</strong>
+      <br />
+      Music in Iran, as evidenced by the "pre-Iranian" archaeological records of Elam, the oldest civilization in southwestern Iran,
+     dates back thousands of years. Iran is the birthplace of the earliest complex instruments, which date back to the third millennium BC.
+     [2] A number of trumpets made of silver, gold, and copper were found in eastern Iran that are attributed to the Oxus civilization and 
+     date back between 2200 and 1750 BC. The use of both vertical and horizontal angular harps have been documented at the archaeological
+     sites of Madaktu (650 BC) and Kul-e Fara (900–600 BC), with the largest collection of Elamite instruments documented at Kul-e Fara.
+     Multiple depictions of horizontal harps were also sculpted in Assyrian palaces, dating back between 865 and 650 BC.
+    </p>
+    <h3><strong>Types of music</strong></h3>
+    <ul class="ul">
+      <li>Classical music</li>
+      <li>Folk music</li>
+      <li>Symphonic music</li>
+      <li>Pop music</li>
+      <li>Jazz and Blues music</li>
+      <li>Rock and Hip hop music</li>
+    </ul>
+    <a href="https://en.wikipedia.org/wiki/Music_of_Iran" target="_blank" class="learn-more">
+      <strong>Learn more on wikipedia</strong>
+    </a>
+    <br />
+    <button class="download-button">Download Now</button>
+    <p class="footer">
+      <strong><em>This page was built by Laili Nemati</em></strong>
+    </p>
+  </div>
+
+  <script>
+    function download() {
+      let name = prompt("What is your name?");
+      let song = prompt("What type of song would you like to download?");
+      let heading = document.getElementById("heading");
+
+      if (song.toLowerCase() === "persian") {
+        heading.innerHTML =
+          "😊 Welcome to the world of Persian songs, " + name + "! 😊";
+      } else {
+        heading.innerHTML =
+          "😥 Sorry, your request is not valid, " + name + " 😥";
+      }
+    }
+
+    let downloadButton = document.querySelector(".download-button");
+    downloadButton.addEventListener("click", download);
+  </script>
+</body>
+</html>
